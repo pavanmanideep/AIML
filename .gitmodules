@@ -1,0 +1,3 @@
+[submodule "AIAgentBuilding/Agent-Framework"]
+	path = AIAgentBuilding/Agent-Framework
+	url = https://github.com/pavanmanideep/Agent-Framework
